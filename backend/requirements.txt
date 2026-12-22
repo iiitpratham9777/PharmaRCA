@@ -1,0 +1,16 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+sqlalchemy==2.0.36
+psycopg2-binary==2.9.10
+pymysql==1.1.1
+pydantic==2.10.4
+python-dotenv==1.0.1
+python-multipart==0.0.20
+pypdf==5.1.0
+groq==0.13.1
+langgraph==0.2.60
+httpx==0.28.1
+pytest==8.3.4
+# Optional OCR for scanned PDFs (also needs system tesseract + poppler):
+# pytesseract
+# pdf2image
